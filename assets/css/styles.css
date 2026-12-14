@@ -742,7 +742,7 @@ p {
 .art-card {
   position: absolute;
   width: min(320px, 80%);
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 1;
   border-radius: var(--radius-lg);
 }
 .art-back {
@@ -769,7 +769,7 @@ p {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   border-radius: inherit;
 }
 .art-badge {
