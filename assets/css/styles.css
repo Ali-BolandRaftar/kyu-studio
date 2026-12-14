@@ -10,6 +10,8 @@
   --brand-700: #c72f30;
   --brand-soft: rgba(245, 70, 71, 0.12);
   --brand-soft-2: rgba(245, 70, 71, 0.22);
+  --action: #ca343b;
+  --action-hover: #b72b33;
 
   --radius-sm: 12px;
   --radius: 18px;
@@ -206,18 +208,18 @@ p {
 }
 
 .btn-primary {
-  background: var(--brand);
+  background: var(--action);
   color: #fff;
-  box-shadow: 5px 5px 0 var(--hard);
+  box-shadow: 0 8px 22px color-mix(in srgb, var(--brand) 26%, transparent);
 }
 .btn-primary:hover {
-  transform: translate(-3px, -3px);
-  box-shadow: 8px 8px 0 var(--hard);
-  background: var(--brand-600);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px color-mix(in srgb, var(--brand) 34%, transparent);
+  background: var(--action-hover);
 }
 .btn-primary:active {
-  transform: translate(0, 0);
-  box-shadow: 3px 3px 0 var(--hard);
+  transform: translateY(0);
+  box-shadow: 0 3px 10px color-mix(in srgb, var(--brand) 22%, transparent);
 }
 
 .btn-ghost {
@@ -965,6 +967,15 @@ p {
   max-width: 52ch;
   margin-inline: auto;
   margin-block-end: 30px;
+}
+.contact-card .btn {
+  max-width: 100%;
+  margin-block-start: 24px;
+  padding-inline: clamp(12px, 4vw, 34px);
+  font-size: clamp(0.82rem, 3.9vw, 1.05rem);
+  direction: ltr;
+  unicode-bidi: isolate;
+  overflow-wrap: anywhere;
 }
 .socials {
   position: relative;
