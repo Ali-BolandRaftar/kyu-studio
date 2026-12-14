@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>کیو استودیو | بازی‌سازی کژوال</title>
+    <title>کیو استودیو | بازی‌های مستقل</title>
     <meta
       name="description"
-      content="کیو استودیو (Kyu Studio) استودیوی بازی‌سازی مستقل و سازندهٔ بازی کژوال «زالزالک». بازی‌های کوچک، لحظه‌های بزرگ."
+      content="کیو استودیو یک استودیوی مستقل بازی‌سازی است. با زالزالک، بازی پازلی واژه‌سازی برای اندروید، آشنا شو."
     />
     <meta name="theme-color" content="#0d0d10" />
 
@@ -40,12 +40,12 @@
     </script>
   </head>
   <body>
-    <a class="skip-link" href="#home" data-i18n="a11y.skip">پرش به محتوا</a>
+    <a class="skip-link" href="#home" data-i18n="a11y.skip">رفتن به محتوای اصلی</a>
 
     <!-- ===== Header ===== -->
     <header class="site-header" id="site-header">
       <div class="container header-inner">
-        <a class="brand" href="#home" aria-label="کیو استودیو">
+        <a class="brand" href="#home" aria-label="کیو استودیو" data-i18n-attr="aria-label:hero.title">
           <span class="brand-mark">
             <img src="assets/img/logo-transparent.png" alt="" width="40" height="40" />
           </span>
@@ -55,11 +55,11 @@
           </span>
         </a>
 
-        <nav class="nav" id="primary-nav" aria-label="ناوبری اصلی">
-          <a href="#home" data-i18n="nav.home">خانه</a>
-          <a href="#about" data-i18n="nav.about">درباره</a>
-          <a href="#game" data-i18n="nav.game">بازی</a>
-          <a href="#media" data-i18n="nav.media">رسانه</a>
+        <nav class="nav" id="primary-nav" aria-label="منوی اصلی" data-i18n-attr="aria-label:nav.label">
+          <a href="#home" data-i18n="nav.home">خونه</a>
+          <a href="#about" data-i18n="nav.about">استودیو</a>
+          <a href="#game" data-i18n="nav.game">بازی‌ها</a>
+          <a href="#media" data-i18n="nav.media">تصاویر</a>
           <a href="#contact" data-i18n="nav.contact">تماس</a>
         </nav>
 
@@ -84,7 +84,8 @@
             class="icon-btn lang-toggle"
             id="lang-toggle"
             type="button"
-            aria-label="تغییر زبان"
+            aria-label="تغییر زبان سایت"
+            data-i18n-attr="aria-label:language.label"
             title="FA / EN"
           >
             <span id="lang-label">EN</span>
@@ -94,7 +95,8 @@
             class="icon-btn menu-toggle"
             id="menu-toggle"
             type="button"
-            aria-label="منو"
+            aria-label="باز کردن منو"
+            data-i18n-attr="aria-label:menu.label"
             aria-expanded="false"
             aria-controls="primary-nav"
           >
@@ -116,25 +118,25 @@
 
         <div class="container hero-grid">
           <div class="hero-copy">
-            <span class="eyebrow" data-i18n="hero.eyebrow">استودیو بازی‌سازی مستقل</span>
+            <span class="eyebrow" data-i18n="hero.eyebrow">یه استودیوی مستقل بازی‌سازی</span>
             <h1 class="hero-title">
               <span data-i18n="hero.title">کیو استودیو</span>
               <span class="accent-dot">.</span>
             </h1>
             <p class="hero-tagline" data-i18n="hero.tagline">
-              بازی‌های کوچک، لحظه‌های بزرگ.
+              ایده‌های تازه، بازی‌هایی برای برگشتن.
             </p>
             <p class="hero-lead" data-i18n="hero.lead">
-              ما در کیو استودیو بازی‌های کژوال و سرگرم‌کننده می‌سازیم؛ از یک ایدهٔ ساده
-              تا تجربه‌ای که دوست داری دوباره و دوباره بازی کنی.
+              ما توی کیو استودیو بازی‌های جورواجور می‌سازیم؛ از ایده‌های کوچیک شروع می‌کنیم
+              و سعی می‌کنیم هر کدوم رو به تجربه‌ای دوست‌داشتنی و به‌یادموندنی تبدیل کنیم.
             </p>
 
             <div class="hero-cta">
               <a class="btn btn-primary" href="#game" data-i18n="hero.ctaPrimary">
-                بازی زالزالک را ببین
+                بیا زالزالک رو ببین
               </a>
               <a class="btn btn-ghost" href="#about" data-i18n="hero.ctaSecondary">
-                دربارهٔ استودیو
+                بیشتر با ما آشنا شو
               </a>
             </div>
 
@@ -147,9 +149,9 @@
             <div class="stage-card stage-logo">
               <img src="assets/img/logo-transparent.png" alt="" width="220" height="220" />
             </div>
-            <span class="stage-chip chip-1" data-i18n="hero.chip1">کلمه‌ای</span>
-            <span class="stage-chip chip-2" data-i18n="hero.chip2">روگ‌لایک</span>
-            <span class="stage-chip chip-3" data-i18n="hero.chip3">کژوال</span>
+            <span class="stage-chip chip-1" data-i18n="hero.chip1">بازی‌های متنوع</span>
+            <span class="stage-chip chip-2" data-i18n="hero.chip2">ایده‌های تازه</span>
+            <span class="stage-chip chip-3" data-i18n="hero.chip3">جزئیات دوست‌داشتنی</span>
             <span class="stage-star">✦</span>
           </div>
         </div>
@@ -158,14 +160,14 @@
       <!-- ===== Marquee ===== -->
       <div class="marquee" aria-hidden="true">
         <div class="marquee-track">
-          <span data-i18n="marquee.1">بازی کژوال</span><span>✦</span>
-          <span data-i18n="marquee.2">طراحی ساده</span><span>✦</span>
-          <span data-i18n="marquee.3">تجربهٔ روان</span><span>✦</span>
-          <span data-i18n="marquee.4">ایده‌های تازه</span><span>✦</span>
-          <span data-i18n="marquee.1">بازی کژوال</span><span>✦</span>
-          <span data-i18n="marquee.2">طراحی ساده</span><span>✦</span>
-          <span data-i18n="marquee.3">تجربهٔ روان</span><span>✦</span>
-          <span data-i18n="marquee.4">ایده‌های تازه</span><span>✦</span>
+          <span data-i18n="marquee.1">بازی‌های جورواجور</span><span>✦</span>
+          <span data-i18n="marquee.2">ایده‌های تازه</span><span>✦</span>
+          <span data-i18n="marquee.3">تجربهٔ خوش‌دست</span><span>✦</span>
+          <span data-i18n="marquee.4">ساخته‌شده با دقت</span><span>✦</span>
+          <span data-i18n="marquee.1">بازی‌های جورواجور</span><span>✦</span>
+          <span data-i18n="marquee.2">ایده‌های تازه</span><span>✦</span>
+          <span data-i18n="marquee.3">تجربهٔ خوش‌دست</span><span>✦</span>
+          <span data-i18n="marquee.4">ساخته‌شده با دقت</span><span>✦</span>
         </div>
       </div>
 
@@ -173,14 +175,14 @@
       <section class="section" id="about">
         <div class="container">
           <div class="section-head reveal">
-            <span class="eyebrow" data-i18n="about.eyebrow">دربارهٔ ما</span>
+            <span class="eyebrow" data-i18n="about.eyebrow">یه کم دربارهٔ ما</span>
             <h2 class="section-title" data-i18n="about.title">
-              استودیویی کوچک با ایده‌های بزرگ
+              از ایده‌های کوچیک تا بازی‌های دوست‌داشتنی
             </h2>
             <p class="section-lead" data-i18n="about.lead">
-              کیو استودیو یک تیم مستقل ایرانی است که روی بازی‌های کژوال تمرکز دارد.
-              باور داریم بازی خوب لازم نیست پیچیده باشد؛ باید ساده، خوش‌دست و لذت‌بخش
-              باشد.
+              ما یه استودیوی مستقل بازی‌سازی هستیم و خودمون رو به یک سبک خاص محدود نمی‌کنیم.
+              هر ایده حال‌وهوای خودش رو داره؛ کار ما اینه که پیداش کنیم و به یه بازی
+              خوش‌ساخت تبدیلش کنیم.
             </p>
           </div>
 
@@ -189,9 +191,9 @@
               <span class="feature-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24"><path d="M4 14a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M8 13v4M6 15h4M16 14h.01M18 16h.01"/></svg>
               </span>
-              <h3 data-i18n="about.card1.title">طراحی کژوال</h3>
+              <h3 data-i18n="about.card1.title">هر ایده، یه بازی</h3>
               <p data-i18n="about.card1.text">
-                بازی‌هایی که در چند ثانیه یاد می‌گیری و ساعت‌ها سرگرم می‌مانی.
+                به یک ژانر نمی‌چسبیم؛ می‌ذاریم هر ایده مسیر و شکل خودش رو پیدا کنه.
               </p>
             </article>
 
@@ -199,9 +201,9 @@
               <span class="feature-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24"><path d="M12 3l2.4 5.2L20 9l-4 4 1 5.8-5-2.9-5 2.9 1-5.8-4-4 5.6-.8z"/></svg>
               </span>
-              <h3 data-i18n="about.card2.title">روایت خلاق</h3>
+              <h3 data-i18n="about.card2.title">جزئیات مهمن</h3>
               <p data-i18n="about.card2.text">
-                هر بازی یک دنیای کوچک با شخصیت و حال‌وهوای خودش.
+                از حس کنترل تا واکنش‌های کوچیک، ریزه‌کاری‌ها بازی رو زنده می‌کنن.
               </p>
             </article>
 
@@ -209,9 +211,9 @@
               <span class="feature-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg>
               </span>
-              <h3 data-i18n="about.card3.title">تجربهٔ روان</h3>
+              <h3 data-i18n="about.card3.title">با آزمون و تغییر</h3>
               <p data-i18n="about.card3.text">
-                عملکرد سبک، رابط تمیز و جزئیاتی که حس خوب می‌سازند.
+                ایده‌ها رو می‌سازیم، بازی می‌کنیم و دست‌کاری‌شون می‌کنیم تا حس هر بازی درست از آب دربیاد.
               </p>
             </article>
           </div>
@@ -223,25 +225,33 @@
         <div class="container">
           <div class="game-grid">
             <div class="game-copy reveal">
-              <span class="eyebrow" data-i18n="game.eyebrow">بازی ما</span>
+              <span class="eyebrow" data-i18n="game.eyebrow">یکی از بازی‌هامون</span>
               <h2 class="game-title" data-i18n="game.title">زالزالک</h2>
               <div class="chips">
-                <span class="chip" data-i18n="game.tag1">کلمه‌ای</span>
-                <span class="chip" data-i18n="game.tag3">کژوال</span>
+                <span class="chip" data-i18n="game.tag1">پازل واژه</span>
+                <span class="chip" data-i18n="game.tag3">برای اندروید</span>
               </div>
               <p class="game-lead" data-i18n="game.lead">
-                زالزالک یک بازی کژوال و پازلی با صفحه‌ای از حروف فارسی است؛ هر روز یک
-                چالش تازه و یک تجربهٔ تکرارپذیر پیش روی توست.
+                زالزالک یه بازی پازلیِ واژه‌سازی برای اندرویده: با حروف فارسی واژه بساز، امتیاز بگیر و توی مسیر به ایستگاه‌های جایزه برس. هر روز Seed ثابتی داره؛ پس اگه باختی، می‌تونی همون چالش رو دوباره امتحان کنی.
+              </p>
+              <p class="game-lead" data-i18n="game.runs">
+                سه طول ران داری: کوتاه، متوسط و بلند. هرچه ران بلندتر باشه، فرصت ارتقای حروف بیشتری می‌گیری: به‌ترتیب یک، دو یا سه بار. جایزه‌ها هم در طول مسیر و با رسیدن به چک‌پوینت‌ها می‌رسن؛ مثلاً صفحه‌ات تا ۲۰ خونه بزرگ‌تر می‌شه یا می‌تونی حروف رو کپی یا عوض کنی.
+              </p>
+              <p class="game-lead" data-i18n="game.companion">
+                یه ربات کوچولوی کائوموجی هم کنارت می‌مونه؛ راهنمایی‌ت می‌کنه، به جواب‌هات واکنش نشون می‌ده و تشویقت می‌کنه. هر وقت خواستی می‌تونی خاموشش کنی.
+              </p>
+              <p class="game-lead" data-i18n="game.relics">
+                روز آخر سکه‌های بیشتری می‌گیری؛ بعداً باهاشون عتیقه می‌خری و برای بازی‌های بعدی همراهت می‌بری.
               </p>
               <a class="btn btn-primary" href="#media" data-i18n="game.cta">
-                تصاویر بازی
+                بیا یه نگاهی بنداز
               </a>
             </div>
 
             <div class="game-art reveal">
               <div class="art-card art-back"></div>
               <div class="art-card art-front">
-                <img class="game-icon" src="assets/img/zolzalak-icon.png" alt="آیکون بازی زالزالک" />
+                <img class="game-icon" src="assets/img/zolzalak-icon.png" alt="آیکون زالزالک، بازی پازلی واژه‌سازی" data-i18n-attr="alt:game.iconAlt" />
               </div>
             </div>
           </div>
@@ -252,33 +262,33 @@
       <section class="section" id="media">
         <div class="container">
           <div class="section-head reveal">
-            <span class="eyebrow" data-i18n="media.eyebrow">رسانه</span>
-            <h2 class="section-title" data-i18n="media.title">نگاهی به بازی</h2>
+            <span class="eyebrow" data-i18n="media.eyebrow">یه نگاه به بازی</span>
+            <h2 class="section-title" data-i18n="media.title">هر روز، یه چالش تازه</h2>
             <p class="section-lead" data-i18n="media.lead">
-              با ساختن واژه‌ها امتیاز بگیر، به ایستگاه‌های جایزه برس و چیدمان حروف را به نفع خودت تغییر بده.
+              چند قاب از صفحه‌ها و انتخاب‌هایی که شکل هر ران رو عوض می‌کنن.
             </p>
           </div>
 
           <div class="media-grid">
             <figure class="media-item reveal">
-              <a class="media-zoom" href="assets/img/zolzalak-gameplay.png" data-lightbox aria-label="بزرگ‌نمایی تصویر صفحهٔ بازی زالزالک با حروف فارسی و نوار پیشرفت روزانه">
-                <img class="media-img" src="assets/img/zolzalak-gameplay.png" alt="صفحهٔ بازی زالزالک با حروف فارسی و نوار پیشرفت روزانه" loading="lazy" />
+              <a class="media-zoom" href="assets/img/zolzalak-gameplay.png" data-lightbox aria-label="بزرگ‌نمایی صفحهٔ بازی زالزالک" data-i18n-attr="aria-label:media.shot1zoom">
+                <img class="media-img" src="assets/img/zolzalak-gameplay.png" alt="صفحهٔ بازی زالزالک با حروف فارسی و نوار پیشرفت روزانه" data-i18n-attr="alt:media.shot1alt" loading="lazy" />
               </a>
-              <figcaption data-i18n="media.shot1cap">ساختن واژه و پیشروی در چالش روزانه</figcaption>
+              <figcaption data-i18n="media.shot1cap">واژه بساز و توی چالش روزانه پیش برو</figcaption>
             </figure>
 
             <figure class="media-item reveal">
-              <a class="media-zoom" href="assets/img/zolzalak-checkpoint-rewards.png" data-lightbox aria-label="بزرگ‌نمایی تصویر انتخاب جایزه در نقطهٔ عطف مسیر زالزالک">
-                <img class="media-img" src="assets/img/zolzalak-checkpoint-rewards.png" alt="انتخاب جایزه در نقطهٔ عطف مسیر زالزالک" loading="lazy" />
+              <a class="media-zoom" href="assets/img/zolzalak-checkpoint-rewards.png" data-lightbox aria-label="بزرگ‌نمایی جایزه‌های زالزالک" data-i18n-attr="aria-label:media.shot2zoom">
+                <img class="media-img" src="assets/img/zolzalak-checkpoint-rewards.png" alt="صفحهٔ انتخاب جایزه در زالزالک" data-i18n-attr="alt:media.shot2alt" loading="lazy" />
               </a>
-              <figcaption data-i18n="media.shot2cap">انتخاب جایزه در ایستگاه‌های پیشرفت</figcaption>
+              <figcaption data-i18n="media.shot2cap">در چک‌پوینت‌ها جایزه‌ات رو انتخاب کن</figcaption>
             </figure>
 
             <figure class="media-item reveal">
-              <a class="media-zoom" href="assets/img/zolzalak-letter-upgrade.png" data-lightbox aria-label="بزرگ‌نمایی تصویر ارتقای حروف انتخاب‌شده برای امتیاز بیشتر در زالزالک">
-                <img class="media-img" src="assets/img/zolzalak-letter-upgrade.png" alt="ارتقای حروف انتخاب‌شده برای امتیاز بیشتر در زالزالک" loading="lazy" />
+              <a class="media-zoom" href="assets/img/zolzalak-letter-upgrade.png" data-lightbox aria-label="بزرگ‌نمایی ارتقای حروف زالزالک" data-i18n-attr="aria-label:media.shot3zoom">
+                <img class="media-img" src="assets/img/zolzalak-letter-upgrade.png" alt="صفحهٔ ارتقای حروف در زالزالک" data-i18n-attr="alt:media.shot3alt" loading="lazy" />
               </a>
-              <figcaption data-i18n="media.shot3cap">ارتقای حروف برای واژه‌های آینده</figcaption>
+              <figcaption data-i18n="media.shot3cap">حروف رو ارتقا بده و برای واژه‌های بعدی آماده شو</figcaption>
             </figure>
           </div>
         </div>
@@ -289,24 +299,24 @@
         <div class="container">
           <div class="contact-card reveal">
             <div class="contact-glow" aria-hidden="true"></div>
-            <span class="eyebrow" data-i18n="contact.eyebrow">تماس</span>
+            <span class="eyebrow" data-i18n="contact.eyebrow">حرفی، ایده‌ای؟</span>
             <h2 class="contact-title" data-i18n="contact.title">
-              بیا با هم بازی بسازیم
+              خوشحال می‌شیم ازت بشنویم
             </h2>
             <p class="contact-lead" data-i18n="contact.lead">
-              برای همکاری، پرسش یا هر ایده‌ای دربارهٔ بازی‌ها با ما در تماس باش.
+              برای همکاری، پرسش یا گپ دربارهٔ بازی‌ها، برامون ایمیل بفرست.
             </p>
             <a class="btn btn-primary btn-lg" href="mailto:hello@kyustudio.ir" data-i18n="contact.cta">
               hello@kyustudio.ir
             </a>
-            <div class="socials" aria-label="شبکه‌های اجتماعی">
-              <a href="#" aria-label="اینستاگرام" title="Instagram">
+            <div class="socials" aria-label="شبکه‌های اجتماعی" data-i18n-attr="aria-label:social.label">
+              <a href="#" aria-label="اینستاگرام کیو استودیو" title="اینستاگرام" data-i18n-attr="aria-label:social.instagram,title:social.instagramTitle">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
               </a>
-              <a href="#" aria-label="تلگرام" title="Telegram">
+              <a href="#" aria-label="تلگرام کیو استودیو" title="تلگرام" data-i18n-attr="aria-label:social.telegram,title:social.telegramTitle">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4L3 11l5 2 2 6 3-4 5 3z"/></svg>
               </a>
-              <a href="#" aria-label="ایکس" title="X">
+              <a href="#" aria-label="ایکس کیو استودیو" title="ایکس" data-i18n-attr="aria-label:social.x,title:social.xTitle">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l7 8-7 8h2.5l5.5-6.3L17.5 20H20l-7.3-8.4L19.5 4H17l-5 5.8L7 4z"/></svg>
               </a>
             </div>
@@ -315,8 +325,8 @@
       </section>
     </main>
 
-    <dialog class="lightbox" id="image-lightbox" aria-label="نمایش بزرگ تصویر">
-      <button class="lightbox-close" type="button" aria-label="بستن تصویر">×</button>
+    <dialog class="lightbox" id="image-lightbox" aria-label="نمایش بزرگ تصویر" data-i18n-attr="aria-label:lightbox.label">
+      <button class="lightbox-close" type="button" aria-label="بستن تصویر" data-i18n-attr="aria-label:lightbox.close">×</button>
       <img src="" alt="" />
     </dialog>
 
@@ -331,7 +341,7 @@
           </div>
         </div>
         <p class="footer-copy">
-          <span data-i18n="footer.rights">© تمامی حقوق محفوظ است.</span>
+          <span data-i18n="footer.rights">© تمام حقوق این وب‌سایت محفوظ است.</span>
           <span class="footer-year" id="year"></span>
         </p>
       </div>

@@ -732,6 +732,12 @@ p {
   max-width: 50ch;
   font-size: 1.02rem;
 }
+.game-lead + .game-lead {
+  margin-block-start: 12px;
+}
+.game-copy .btn {
+  margin-block-start: 22px;
+}
 
 .game-art {
   position: relative;
