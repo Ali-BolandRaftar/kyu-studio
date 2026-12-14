@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>کیو استودیو | بازی‌سازی کژوال</title>
+    <meta
+      name="description"
+      content="کیو استودیو (Kyu Studio) استودیوی بازی‌سازی مستقل و سازندهٔ بازی کژوال «زالزالک». بازی‌های کوچک، لحظه‌های بزرگ."
+    />
+    <meta name="theme-color" content="#0d0d10" />
+
+    <link rel="icon" href="assets/img/logo-transparent.png" />
+    <link rel="apple-touch-icon" href="assets/img/logo-transparent.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="assets/css/styles.css" />
+
+    <!-- Set theme before first paint to avoid a flash -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("kyu-theme");
+          var theme =
+            saved ||
+            (window.matchMedia("(prefers-color-scheme: light)").matches
+              ? "light"
+              : "dark");
+          document.documentElement.dataset.theme = theme;
+        } catch (e) {
+          document.documentElement.dataset.theme = "dark";
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#home" data-i18n="a11y.skip">پرش به محتوا</a>
+
+    <!-- ===== Header ===== -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home" aria-label="کیو استودیو">
+          <span class="brand-mark">
+            <img src="assets/img/logo-transparent.png" alt="" width="40" height="40" />
+          </span>
+          <span class="brand-text">
+            <strong>Kyu</strong>
+            <span data-i18n="brand.studio">استودیو</span>
+          </span>
+        </a>
+
+        <nav class="nav" id="primary-nav" aria-label="ناوبری اصلی">
+          <a href="#home" data-i18n="nav.home">خانه</a>
+          <a href="#about" data-i18n="nav.about">درباره</a>
+          <a href="#game" data-i18n="nav.game">بازی</a>
+          <a href="#media" data-i18n="nav.media">رسانه</a>
+          <a href="#contact" data-i18n="nav.contact">تماس</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            class="icon-btn theme-toggle"
+            id="theme-toggle"
+            type="button"
+            aria-label="تغییر حالت روشن/تاریک"
+            data-i18n-attr="aria-label:theme.label"
+          >
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.2" />
+              <path d="M12 2v2.4M12 19.6V22M2 12h2.4M19.6 12H22M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7" />
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" />
+            </svg>
+          </button>
+
+          <button
+            class="icon-btn lang-toggle"
+            id="lang-toggle"
+            type="button"
+            aria-label="تغییر زبان"
+            title="FA / EN"
+          >
+            <span id="lang-label">EN</span>
+          </button>
+
+          <button
+            class="icon-btn menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-label="منو"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ===== Hero ===== -->
+      <section class="hero" id="home">
+        <div class="hero-bg" aria-hidden="true">
+          <span class="shape shape-blob"></span>
+          <span class="shape shape-ring"></span>
+          <span class="shape shape-square"></span>
+          <span class="shape shape-dot"></span>
+        </div>
+
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow" data-i18n="hero.eyebrow">استودیو بازی‌سازی مستقل</span>
+            <h1 class="hero-title">
+              <span data-i18n="hero.title">کیو استودیو</span>
+              <span class="accent-dot">.</span>
+            </h1>
+            <p class="hero-tagline" data-i18n="hero.tagline">
+              بازی‌های کوچک، لحظه‌های بزرگ.
+            </p>
+            <p class="hero-lead" data-i18n="hero.lead">
+              ما در کیو استودیو بازی‌های کژوال و سرگرم‌کننده می‌سازیم؛ از یک ایدهٔ ساده
+              تا تجربه‌ای که دوست داری دوباره و دوباره بازی کنی.
+            </p>
+
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#game" data-i18n="hero.ctaPrimary">
+                بازی زالزالک را ببین
+              </a>
+              <a class="btn btn-ghost" href="#about" data-i18n="hero.ctaSecondary">
+                دربارهٔ استودیو
+              </a>
+            </div>
+
+            <p class="hero-legal">
+              <span data-i18n="hero.legalLabel">شرکت توسعه افزار پویان چکاوک</span>
+            </p>
+          </div>
+
+          <div class="hero-stage" aria-hidden="true">
+            <div class="stage-card stage-logo">
+              <img src="assets/img/logo-transparent.png" alt="" width="220" height="220" />
+            </div>
+            <span class="stage-chip chip-1" data-i18n="hero.chip1">کلمه‌ای</span>
+            <span class="stage-chip chip-2" data-i18n="hero.chip2">روگ‌لایک</span>
+            <span class="stage-chip chip-3" data-i18n="hero.chip3">کژوال</span>
+            <span class="stage-star">✦</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Marquee ===== -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span data-i18n="marquee.1">بازی کژوال</span><span>✦</span>
+          <span data-i18n="marquee.2">طراحی ساده</span><span>✦</span>
+          <span data-i18n="marquee.3">تجربهٔ روان</span><span>✦</span>
+          <span data-i18n="marquee.4">ایده‌های تازه</span><span>✦</span>
+          <span data-i18n="marquee.1">بازی کژوال</span><span>✦</span>
+          <span data-i18n="marquee.2">طراحی ساده</span><span>✦</span>
+          <span data-i18n="marquee.3">تجربهٔ روان</span><span>✦</span>
+          <span data-i18n="marquee.4">ایده‌های تازه</span><span>✦</span>
+        </div>
+      </div>
+
+      <!-- ===== About ===== -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow" data-i18n="about.eyebrow">دربارهٔ ما</span>
+            <h2 class="section-title" data-i18n="about.title">
+              استودیویی کوچک با ایده‌های بزرگ
+            </h2>
+            <p class="section-lead" data-i18n="about.lead">
+              کیو استودیو یک تیم مستقل ایرانی است که روی بازی‌های کژوال تمرکز دارد.
+              باور داریم بازی خوب لازم نیست پیچیده باشد؛ باید ساده، خوش‌دست و لذت‌بخش
+              باشد.
+            </p>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card reveal">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 14a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M8 13v4M6 15h4M16 14h.01M18 16h.01"/></svg>
+              </span>
+              <h3 data-i18n="about.card1.title">طراحی کژوال</h3>
+              <p data-i18n="about.card1.text">
+                بازی‌هایی که در چند ثانیه یاد می‌گیری و ساعت‌ها سرگرم می‌مانی.
+              </p>
+            </article>
+
+            <article class="feature-card reveal">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3l2.4 5.2L20 9l-4 4 1 5.8-5-2.9-5 2.9 1-5.8-4-4 5.6-.8z"/></svg>
+              </span>
+              <h3 data-i18n="about.card2.title">روایت خلاق</h3>
+              <p data-i18n="about.card2.text">
+                هر بازی یک دنیای کوچک با شخصیت و حال‌وهوای خودش.
+              </p>
+            </article>
+
+            <article class="feature-card reveal">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg>
+              </span>
+              <h3 data-i18n="about.card3.title">تجربهٔ روان</h3>
+              <p data-i18n="about.card3.text">
+                عملکرد سبک، رابط تمیز و جزئیاتی که حس خوب می‌سازند.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Game ===== -->
+      <section class="section section-game" id="game">
+        <div class="container">
+          <div class="game-grid">
+            <div class="game-copy reveal">
+              <span class="eyebrow" data-i18n="game.eyebrow">بازی ما</span>
+              <h2 class="game-title" data-i18n="game.title">زالزالک</h2>
+              <div class="chips">
+                <span class="chip" data-i18n="game.tag1">کلمه‌ای</span>
+                <span class="chip" data-i18n="game.tag2">روگ‌لایک</span>
+                <span class="chip" data-i18n="game.tag3">کژوال</span>
+              </div>
+              <p class="game-lead" data-i18n="game.lead">
+                زالزالک یک بازی کلمه‌ای با چاشنی روگ‌لایک است؛ هر دور یک چالش تازه،
+                هر انتخاب یک مسیر متفاوت. جزئیات کامل بازی به‌زودی همین‌جا منتشر می‌شود.
+              </p>
+              <a class="btn btn-primary" href="#media" data-i18n="game.cta">
+                تصاویر و تریلر
+              </a>
+            </div>
+
+            <div class="game-art reveal" aria-hidden="true">
+              <div class="art-card art-back"></div>
+              <div class="art-card art-front">
+                <span class="art-letter">ز</span>
+                <span class="art-badge">Kyu</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Media ===== -->
+      <section class="section" id="media">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow" data-i18n="media.eyebrow">رسانه</span>
+            <h2 class="section-title" data-i18n="media.title">نگاهی به بازی</h2>
+            <p class="section-lead" data-i18n="media.lead">
+              جای اسکرین‌شات‌ها و تریلر بازی. بعداً تصاویر نهایی را جایگزین می‌کنیم.
+            </p>
+          </div>
+
+          <div class="media-grid">
+            <!--
+              برای جایگزینی هر تصویر، کافی است بلوک <div class="media-placeholder">...</div>
+              را با <img class="media-img" src="..." alt="..." /> عوض کنی.
+            -->
+            <figure class="media-item reveal">
+              <div class="media-placeholder">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 15l5-4 4 3 3-2 6 4"/><circle cx="8.5" cy="8.5" r="1.4"/></svg>
+                <span data-i18n="media.shot1">اسکرین‌شات ۱</span>
+              </div>
+              <figcaption data-i18n="media.shot1cap">نمای بازی</figcaption>
+            </figure>
+
+            <figure class="media-item reveal">
+              <div class="media-placeholder">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 15l5-4 4 3 3-2 6 4"/><circle cx="8.5" cy="8.5" r="1.4"/></svg>
+                <span data-i18n="media.shot2">اسکرین‌شات ۲</span>
+              </div>
+              <figcaption data-i18n="media.shot2cap">لحظه‌ای از گیم‌پلی</figcaption>
+            </figure>
+
+            <figure class="media-item reveal">
+              <div class="media-placeholder">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 15l5-4 4 3 3-2 6 4"/><circle cx="8.5" cy="8.5" r="1.4"/></svg>
+                <span data-i18n="media.shot3">اسکرین‌شات ۳</span>
+              </div>
+              <figcaption data-i18n="media.shot3cap">جزئیات هنری</figcaption>
+            </figure>
+
+            <!-- Trailer placeholder: replace inner content with <video> or <iframe> when ready -->
+            <figure class="media-item media-trailer reveal">
+              <div class="media-placeholder media-video">
+                <span class="play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </span>
+                <span class="trailer-label" data-i18n="media.trailerLabel">تریلر بازی</span>
+                <span class="trailer-note" data-i18n="media.trailerNote">به‌زودی</span>
+              </div>
+              <figcaption data-i18n="media.trailercap">تریلر معرفی</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Contact ===== -->
+      <section class="section section-contact" id="contact">
+        <div class="container">
+          <div class="contact-card reveal">
+            <div class="contact-glow" aria-hidden="true"></div>
+            <span class="eyebrow" data-i18n="contact.eyebrow">تماس</span>
+            <h2 class="contact-title" data-i18n="contact.title">
+              بیا با هم بازی بسازیم
+            </h2>
+            <p class="contact-lead" data-i18n="contact.lead">
+              برای همکاری، پرسش یا هر ایده‌ای دربارهٔ بازی‌ها با ما در تماس باش.
+            </p>
+            <a class="btn btn-primary btn-lg" href="mailto:hello@kyustudio.ir" data-i18n="contact.cta">
+              hello@kyustudio.ir
+            </a>
+            <div class="socials" aria-label="شبکه‌های اجتماعی">
+              <a href="#" aria-label="اینستاگرام" title="Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+              </a>
+              <a href="#" aria-label="تلگرام" title="Telegram">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4L3 11l5 2 2 6 3-4 5 3z"/></svg>
+              </a>
+              <a href="#" aria-label="ایکس" title="X">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l7 8-7 8h2.5l5.5-6.3L17.5 20H20l-7.3-8.4L19.5 4H17l-5 5.8L7 4z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img src="assets/img/logo-transparent.png" alt="" width="36" height="36" />
+          <div>
+            <strong>Kyu Studio</strong>
+            <span data-i18n="footer.legal">شرکت توسعه افزار پویان چکاوک</span>
+          </div>
+        </div>
+        <p class="footer-copy">
+          <span data-i18n="footer.rights">© تمامی حقوق محفوظ است.</span>
+          <span class="footer-year" id="year"></span>
+        </p>
+      </div>
+    </footer>
+
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
