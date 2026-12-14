@@ -64,6 +64,32 @@
     });
   }
 
+  /* ---------- Screenshot lightbox ---------- */
+  var lightbox = document.getElementById("image-lightbox");
+  var lightboxImage = lightbox ? lightbox.querySelector("img") : null;
+  var lightboxClose = lightbox
+    ? lightbox.querySelector(".lightbox-close")
+    : null;
+  if (lightbox && lightboxImage) {
+    document.querySelectorAll("[data-lightbox]").forEach(function (link) {
+      link.addEventListener("click", function (event) {
+        event.preventDefault();
+        var image = link.querySelector("img");
+        lightboxImage.src = link.href;
+        lightboxImage.alt = image ? image.alt : "";
+        lightbox.showModal();
+      });
+    });
+    if (lightboxClose) {
+      lightboxClose.addEventListener("click", function () {
+        lightbox.close();
+      });
+    }
+    lightbox.addEventListener("click", function (event) {
+      if (event.target === lightbox) lightbox.close();
+    });
+  }
+
   /* ---------- Header scroll state ---------- */
   var header = document.getElementById("site-header");
   function onScroll() {

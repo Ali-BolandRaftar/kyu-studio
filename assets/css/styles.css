@@ -753,6 +753,7 @@ p {
 .art-front {
   display: grid;
   place-items: center;
+  overflow: hidden;
   background: var(--surface);
   border: 1px solid var(--line);
   transform: rotate(-4deg);
@@ -763,6 +764,13 @@ p {
   font-size: clamp(3.4rem, 9vw, 6rem);
   font-weight: 900;
   color: var(--brand);
+}
+.game-icon {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
 }
 .art-badge {
   position: absolute;
@@ -782,6 +790,12 @@ p {
 }
 .media-item {
   margin: 0;
+}
+.media-zoom {
+  display: block;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  cursor: zoom-in;
 }
 .media-placeholder {
   position: relative;
@@ -814,9 +828,56 @@ p {
 }
 .media-img {
   width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
+  aspect-ratio: 529 / 942;
+  object-fit: contain;
+  background: #18241b;
   border-radius: var(--radius-lg);
+  transition: transform 0.35s var(--ease);
+}
+.media-zoom:hover .media-img {
+  transform: scale(1.035);
+}
+.lightbox {
+  position: fixed;
+  width: auto;
+  max-width: calc(92vw - 28px);
+  max-height: 96dvh;
+  padding: 14px;
+  overflow: visible;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-soft);
+}
+.lightbox::backdrop {
+  background: rgba(7, 10, 8, 0.82);
+  backdrop-filter: blur(6px);
+}
+.lightbox img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: calc(92vw - 28px);
+  max-height: calc(96dvh - 28px);
+  object-fit: contain;
+  border-radius: calc(var(--radius-lg) - 8px);
+}
+.lightbox-close {
+  position: absolute;
+  z-index: 1;
+  inset-block-start: 8px;
+  inset-inline-end: 8px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 1.65rem;
+  line-height: 1;
+}
+.lightbox-close:hover {
+  background: var(--brand);
+  color: #fff;
 }
 .media-item figcaption {
   margin-block-start: 12px;

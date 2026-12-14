@@ -238,11 +238,10 @@
               </a>
             </div>
 
-            <div class="game-art reveal" aria-hidden="true">
+            <div class="game-art reveal">
               <div class="art-card art-back"></div>
               <div class="art-card art-front">
-                <span class="art-letter">ز</span>
-                <span class="art-badge">Kyu</span>
+                <img class="game-icon" src="assets/img/zolzalak-icon.png" alt="آیکون بازی زالزالک" />
               </div>
             </div>
           </div>
@@ -262,17 +261,23 @@
 
           <div class="media-grid">
             <figure class="media-item reveal">
-              <img class="media-img" src="assets/img/zolzalak-gameplay.png" alt="صفحهٔ بازی زالزالک با حروف فارسی و نوار پیشرفت روزانه" loading="lazy" />
+              <a class="media-zoom" href="assets/img/zolzalak-gameplay.png" data-lightbox aria-label="بزرگ‌نمایی تصویر صفحهٔ بازی زالزالک با حروف فارسی و نوار پیشرفت روزانه">
+                <img class="media-img" src="assets/img/zolzalak-gameplay.png" alt="صفحهٔ بازی زالزالک با حروف فارسی و نوار پیشرفت روزانه" loading="lazy" />
+              </a>
               <figcaption data-i18n="media.shot1cap">ساختن واژه و پیشروی در چالش روزانه</figcaption>
             </figure>
 
             <figure class="media-item reveal">
-              <img class="media-img" src="assets/img/zolzalak-checkpoint-rewards.png" alt="انتخاب جایزه در نقطهٔ عطف مسیر زالزالک" loading="lazy" />
+              <a class="media-zoom" href="assets/img/zolzalak-checkpoint-rewards.png" data-lightbox aria-label="بزرگ‌نمایی تصویر انتخاب جایزه در نقطهٔ عطف مسیر زالزالک">
+                <img class="media-img" src="assets/img/zolzalak-checkpoint-rewards.png" alt="انتخاب جایزه در نقطهٔ عطف مسیر زالزالک" loading="lazy" />
+              </a>
               <figcaption data-i18n="media.shot2cap">انتخاب جایزه در ایستگاه‌های پیشرفت</figcaption>
             </figure>
 
             <figure class="media-item reveal">
-              <img class="media-img" src="assets/img/zolzalak-letter-upgrade.png" alt="ارتقای حروف انتخاب‌شده برای امتیاز بیشتر در زالزالک" loading="lazy" />
+              <a class="media-zoom" href="assets/img/zolzalak-letter-upgrade.png" data-lightbox aria-label="بزرگ‌نمایی تصویر ارتقای حروف انتخاب‌شده برای امتیاز بیشتر در زالزالک">
+                <img class="media-img" src="assets/img/zolzalak-letter-upgrade.png" alt="ارتقای حروف انتخاب‌شده برای امتیاز بیشتر در زالزالک" loading="lazy" />
+              </a>
               <figcaption data-i18n="media.shot3cap">ارتقای حروف برای واژه‌های آینده</figcaption>
             </figure>
           </div>
@@ -309,6 +314,11 @@
         </div>
       </section>
     </main>
+
+    <dialog class="lightbox" id="image-lightbox" aria-label="نمایش بزرگ تصویر">
+      <button class="lightbox-close" type="button" aria-label="بستن تصویر">×</button>
+      <img src="" alt="" />
+    </dialog>
 
     <!-- ===== Footer ===== -->
     <footer class="site-footer">
