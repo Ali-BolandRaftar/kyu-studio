@@ -968,6 +968,15 @@ p {
   margin-inline: auto;
   margin-block-end: 30px;
 }
+.hero-lead,
+.section-lead,
+.feature-card p,
+.game-lead,
+.contact-lead {
+  text-align: justify;
+  text-justify: inter-word;
+  text-align-last: start;
+}
 .contact-card .btn {
   max-width: 100%;
   margin-block-start: 24px;
