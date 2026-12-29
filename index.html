@@ -10,6 +10,33 @@
     />
     <meta name="theme-color" content="#0d0d10" />
 
+    <link rel="canonical" href="https://kyu-studio.vercel.app/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Kyu Studio" />
+    <meta property="og:title" content="کیو استودیو | بازی‌های مستقل" />
+    <meta
+      property="og:description"
+      content="کیو استودیو یک استودیوی مستقل بازی‌سازی است. با زالزالک، بازی پازلی واژه‌سازی برای اندروید، آشنا شو."
+    />
+    <meta property="og:url" content="https://kyu-studio.vercel.app/" />
+    <meta property="og:image" content="https://kyu-studio.vercel.app/assets/img/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="کیو استودیو — استودیوی مستقل بازی‌سازی" />
+    <meta property="og:locale" content="fa_IR" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="کیو استودیو | بازی‌های مستقل" />
+    <meta
+      name="twitter:description"
+      content="کیو استودیو یک استودیوی مستقل بازی‌سازی است. با زالزالک، بازی پازلی واژه‌سازی برای اندروید، آشنا شو."
+    />
+    <meta name="twitter:image" content="https://kyu-studio.vercel.app/assets/img/og-image.png" />
+
     <link rel="icon" href="assets/img/logo-transparent.png" />
     <link rel="apple-touch-icon" href="assets/img/logo-transparent.png" />
 
@@ -37,6 +64,46 @@
           document.documentElement.dataset.theme = "dark";
         }
       })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://kyu-studio.vercel.app/#organization",
+            "name": "Kyu Studio",
+            "alternateName": ["کیو استودیو", "استودیو بازی‌سازی کیو"],
+            "legalName": "شرکت توسعه افزار پویان چکاوک",
+            "url": "https://kyu-studio.vercel.app/",
+            "logo": "https://kyu-studio.vercel.app/assets/img/logo-transparent.png",
+            "email": "ali.bolandraftar@gmail.com"
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://kyu-studio.vercel.app/#website",
+            "url": "https://kyu-studio.vercel.app/",
+            "name": "Kyu Studio",
+            "alternateName": "کیو استودیو",
+            "inLanguage": "fa-IR",
+            "publisher": { "@id": "https://kyu-studio.vercel.app/#organization" }
+          },
+          {
+            "@type": "VideoGame",
+            "@id": "https://kyu-studio.vercel.app/#zolzalak",
+            "name": "زالزالک",
+            "alternateName": "Zolzalak",
+            "description": "زالزالک یک بازی پازلی واژه‌سازی برای اندروید است؛ با حروف فارسی واژه بساز، امتیاز بگیر و در چالش روزانه پیش برو.",
+            "genre": ["Puzzle", "Word game"],
+            "gamePlatform": ["Android"],
+            "operatingSystem": "Android",
+            "inLanguage": "fa-IR",
+            "image": "https://kyu-studio.vercel.app/assets/img/zolzalak-gameplay.png",
+            "publisher": { "@id": "https://kyu-studio.vercel.app/#organization" }
+          }
+        ]
+      }
     </script>
   </head>
   <body>
